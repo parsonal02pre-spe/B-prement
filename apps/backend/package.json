@@ -1,0 +1,1 @@
+{"name":"@barkpay/backend","private":true,"scripts":{"dev":"tsx watch src/index.ts","build":"tsc","start":"tsx src/index.ts","test":"tsx --test ../../../tests/*.test.ts"},"dependencies":{"express":"^5.2.1","cors":"^2.8.6","helmet":"^8.1.0","morgan":"^1.10.1","jsonwebtoken":"^9.0.3","bcryptjs":"^3.0.3","pg":"^8.16.3","ws":"^8.18.3","zod":"^4.3.6","uuid":"^13.0.0"}}

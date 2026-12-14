@@ -1,0 +1,29 @@
+services:
+  postgres:
+    extends:
+      file: infrastructure/docker/docker-compose.yml
+      service: postgres
+  redis:
+    extends:
+      file: infrastructure/docker/docker-compose.yml
+      service: redis
+  backend:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/backend.Dockerfile
+    environment:
+      DATABASE_URL: postgresql://barkpay:barkpay@postgres:5432/barkpay
+      JWT_SECRET: local-sandbox-secret
+      PORT: 4000
+    ports: ["4000:4000"]
+    depends_on: [postgres,redis]
+  admin:
+    build:
+      context: apps/admin
+      dockerfile: ../../infrastructure/docker/admin.Dockerfile
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:4000
+    ports: ["3000:3000"]
+    depends_on: [backend]
+volumes:
+  barkpay_pg:
