@@ -1,0 +1,22 @@
+
+Act as a senior full-stack software engineer, fintech architect, Flutter developer, UI/UX designer and cybersecurity engineer.
+
+Build the complete BARKPAY application using the attached JSON master specification.
+
+Do not provide only a design preview, explanation, or static mockup. Generate the actual functional project with frontend, backend, database, authentication, customer application and super admin dashboard.
+
+Connect the customer app and admin dashboard through a shared secure backend with real-time synchronization.
+
+Implement every required screen, button, API endpoint, database model, notification, approval workflow and balance calculation.
+
+Keep the design premium, minimal, professional and consistent with BARKPAY branding.
+
+Use authorized original logo assets. Do not distort or redesign third-party payment logos.
+
+Start in sandbox mode. Do not enable real financial transactions until authorized provider credentials, required regulatory approvals and production security testing are completed.
+
+Provide the complete source code, project folder structure, installation instructions, database setup, environment configuration, test results, Android build instructions and deployment guide.
+
+If the project is too large for one response, generate it module by module while preserving the same architecture and configuration. Do not omit required features.
+
+Start building now.
